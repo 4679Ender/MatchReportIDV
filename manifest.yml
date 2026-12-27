@@ -1,0 +1,11 @@
+id: top.igal.bpsys.MatchReport
+name: 战报工具 Match Report
+description: 静默记录整场 BP 过程，赛后一键生成 16:9 战报图（队徽、比分、地图、Ban-Pick 全记录）。
+entranceAssembly: neo-bpsys-wpf.MatchReport.dll
+url: https://github.com/4679Ender/MatchReportIDV
+version: 1.0.0.0
+apiVersion: 3.0.0.0
+author: IGAL
+icon: icon.png
+
+

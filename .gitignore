@@ -1,0 +1,10 @@
+bin/
+obj/
+build/
+dist/
+publish/
+preview/
+refs/
+*.user
+*.suo
+.vs/
