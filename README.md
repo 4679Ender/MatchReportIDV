@@ -84,7 +84,3 @@ dotnet run -c Debug
 ## 许可
 
 GPL-3.0，与 neo-bpsys-wpf 保持一致。
-
-## 作者
-
-IGAL · 广西艺术学院电子竞技网络协会
